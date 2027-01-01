@@ -1,31 +1,31 @@
 {
   "year": 2026,
-  "generatedAt": "2026-12-30T12:37:41.554Z",
-  "isFinal": false,
+  "generatedAt": "2027-01-01T16:54:00.898Z",
+  "isFinal": true,
   "period": {
     "from": "2026-05-26",
-    "to": "2026-12-29",
+    "to": "2026-12-31",
     "hourlyFrom": "2026-08-09",
     "missingDates": [
       "2026-08-06"
     ]
   },
   "totals": {
-    "days": 143,
-    "prs": 642492,
-    "scored": 610205,
+    "days": 145,
+    "prs": 654987,
+    "scored": 622124,
     "counts": {
-      "organic": 374028,
-      "mixed": 83738,
-      "automation": 152439,
-      "insufficient-data": 32287
+      "organic": 378746,
+      "mixed": 86207,
+      "automation": 157171,
+      "insufficient-data": 32863
     },
     "shares": {
-      "organic": 61.3,
-      "mixed": 13.7,
-      "automation": 25
+      "organic": 60.9,
+      "mixed": 13.9,
+      "automation": 25.3
     },
-    "bountyPrs": 15673
+    "bountyPrs": 15718
   },
   "months": [
     {
@@ -98,19 +98,19 @@
     },
     {
       "month": "2026-12",
-      "days": 29,
-      "prs": 172517,
-      "scored": 163628,
+      "days": 31,
+      "prs": 185012,
+      "scored": 175547,
       "counts": {
-        "organic": 80767,
-        "mixed": 34315,
-        "automation": 48546,
-        "insufficient-data": 8889
+        "organic": 85485,
+        "mixed": 36784,
+        "automation": 53278,
+        "insufficient-data": 9465
       },
       "shares": {
-        "organic": 49.4,
+        "organic": 48.7,
         "mixed": 21,
-        "automation": 29.7
+        "automation": 30.3
       }
     }
   ],
@@ -229,19 +229,19 @@
       "version": "3.3.0",
       "from": "2026-11-16",
       "to": "2026-12-31",
-      "days": 44,
-      "prs": 254372,
-      "scored": 241597,
+      "days": 46,
+      "prs": 266867,
+      "scored": 253516,
       "counts": {
-        "organic": 124724,
-        "mixed": 50428,
-        "automation": 66445,
-        "insufficient-data": 12775
+        "organic": 129442,
+        "mixed": 52897,
+        "automation": 71177,
+        "insufficient-data": 13351
       },
       "shares": {
-        "organic": 51.6,
+        "organic": 51.1,
         "mixed": 20.9,
-        "automation": 27.5
+        "automation": 28.1
       }
     }
   ],
@@ -298,22 +298,22 @@
       },
       {
         "weekday": "wednesday",
-        "days": 14,
-        "averagePrs": 5829,
+        "days": 15,
+        "averagePrs": 5896,
         "shares": {
-          "organic": 63.8,
-          "mixed": 13.6,
-          "automation": 22.5
+          "organic": 61.9,
+          "mixed": 14.3,
+          "automation": 23.8
         }
       },
       {
         "weekday": "thursday",
-        "days": 16,
-        "averagePrs": 5806,
+        "days": 17,
+        "averagePrs": 5798,
         "shares": {
-          "organic": 64.4,
-          "mixed": 14.2,
-          "automation": 21.4
+          "organic": 63,
+          "mixed": 14.5,
+          "automation": 22.5
         }
       },
       {
@@ -348,12 +348,12 @@
       }
     ],
     "workweek": {
-      "days": 84,
-      "averagePrs": 5346,
+      "days": 86,
+      "averagePrs": 5367,
       "shares": {
-        "organic": 63.3,
-        "mixed": 13.8,
-        "automation": 22.9
+        "organic": 62.6,
+        "mixed": 14,
+        "automation": 23.4
       }
     },
     "weekend": {
@@ -406,8 +406,8 @@
   },
   "rowCoverage": {
     "from": "2026-08-26T10:00:00.000Z",
-    "hours": 2970,
-    "prs": 622348
+    "hours": 3018,
+    "prs": 634843
   },
   "repos": {
     "seen": 432,
@@ -415,341 +415,341 @@
     "busiest": [
       {
         "name": "openclaw/openclaw",
-        "prs": 67790,
-        "scored": 66558,
+        "prs": 69019,
+        "scored": 67770,
         "counts": {
-          "organic": 16996,
-          "mixed": 8658,
-          "automation": 40904,
-          "insufficient-data": 1232
+          "organic": 17402,
+          "mixed": 8791,
+          "automation": 41577,
+          "insufficient-data": 1249
         },
         "shares": {
-          "organic": 25.5,
+          "organic": 25.7,
           "mixed": 13,
-          "automation": 61.5
+          "automation": 61.4
         },
-        "cappedHours": 946
+        "cappedHours": 965
       },
       {
         "name": "posthog/posthog",
-        "prs": 24595,
-        "scored": 24467,
+        "prs": 24625,
+        "scored": 24494,
         "counts": {
-          "organic": 17632,
+          "organic": 17633,
           "mixed": 3614,
-          "automation": 3221,
-          "insufficient-data": 128
+          "automation": 3247,
+          "insufficient-data": 131
         },
         "shares": {
-          "organic": 72.1,
+          "organic": 72,
           "mixed": 14.8,
-          "automation": 13.2
+          "automation": 13.3
         },
         "cappedHours": 128
       },
       {
         "name": "sgl-project/sglang",
-        "prs": 21996,
-        "scored": 19989,
+        "prs": 22621,
+        "scored": 20573,
         "counts": {
-          "organic": 12633,
-          "mixed": 4484,
-          "automation": 2872,
-          "insufficient-data": 2007
+          "organic": 12902,
+          "mixed": 4640,
+          "automation": 3031,
+          "insufficient-data": 2048
         },
         "shares": {
-          "organic": 63.2,
-          "mixed": 22.4,
-          "automation": 14.4
+          "organic": 62.7,
+          "mixed": 22.6,
+          "automation": 14.7
         },
-        "cappedHours": 17
+        "cappedHours": 20
       },
       {
         "name": "clickhouse/clickhouse",
-        "prs": 21920,
-        "scored": 21509,
+        "prs": 22272,
+        "scored": 21856,
         "counts": {
-          "organic": 11297,
-          "mixed": 3184,
-          "automation": 7028,
-          "insufficient-data": 411
+          "organic": 11410,
+          "mixed": 3228,
+          "automation": 7218,
+          "insufficient-data": 416
         },
         "shares": {
-          "organic": 52.5,
+          "organic": 52.2,
           "mixed": 14.8,
-          "automation": 32.7
+          "automation": 33
         },
         "cappedHours": 37
       },
       {
         "name": "vllm-project/vllm",
-        "prs": 19200,
-        "scored": 17298,
+        "prs": 19716,
+        "scored": 17755,
         "counts": {
-          "organic": 12857,
-          "mixed": 2687,
-          "automation": 1754,
-          "insufficient-data": 1902
+          "organic": 13116,
+          "mixed": 2816,
+          "automation": 1823,
+          "insufficient-data": 1961
         },
         "shares": {
-          "organic": 74.3,
-          "mixed": 15.5,
-          "automation": 10.1
+          "organic": 73.9,
+          "mixed": 15.9,
+          "automation": 10.3
         },
         "cappedHours": 2
       },
       {
         "name": "berriai/litellm",
-        "prs": 14776,
-        "scored": 13659,
+        "prs": 15184,
+        "scored": 14049,
         "counts": {
-          "organic": 6247,
-          "mixed": 2101,
-          "automation": 5311,
-          "insufficient-data": 1117
+          "organic": 6389,
+          "mixed": 2210,
+          "automation": 5450,
+          "insufficient-data": 1135
         },
         "shares": {
-          "organic": 45.7,
-          "mixed": 15.4,
-          "automation": 38.9
+          "organic": 45.5,
+          "mixed": 15.7,
+          "automation": 38.8
         },
         "cappedHours": 21
       },
       {
         "name": "home-assistant/core",
-        "prs": 14455,
-        "scored": 13717,
+        "prs": 14811,
+        "scored": 14059,
         "counts": {
-          "organic": 8250,
-          "mixed": 1921,
-          "automation": 3546,
-          "insufficient-data": 738
+          "organic": 8446,
+          "mixed": 2024,
+          "automation": 3589,
+          "insufficient-data": 752
         },
         "shares": {
           "organic": 60.1,
-          "mixed": 14,
-          "automation": 25.9
+          "mixed": 14.4,
+          "automation": 25.5
         },
-        "cappedHours": 21
+        "cappedHours": 22
       },
       {
         "name": "pytorch/pytorch",
-        "prs": 11376,
-        "scored": 10616,
+        "prs": 11617,
+        "scored": 10853,
         "counts": {
-          "organic": 6939,
-          "mixed": 1332,
-          "automation": 2345,
-          "insufficient-data": 760
+          "organic": 7028,
+          "mixed": 1415,
+          "automation": 2410,
+          "insufficient-data": 764
         },
         "shares": {
-          "organic": 65.4,
-          "mixed": 12.5,
-          "automation": 22.1
+          "organic": 64.8,
+          "mixed": 13,
+          "automation": 22.2
         },
         "cappedHours": 12
       },
       {
         "name": "microsoft/vscode",
-        "prs": 10795,
-        "scored": 10472,
+        "prs": 10839,
+        "scored": 10510,
         "counts": {
-          "organic": 9088,
-          "mixed": 583,
-          "automation": 801,
-          "insufficient-data": 323
+          "organic": 9114,
+          "mixed": 586,
+          "automation": 810,
+          "insufficient-data": 329
         },
         "shares": {
-          "organic": 86.8,
+          "organic": 86.7,
           "mixed": 5.6,
-          "automation": 7.6
+          "automation": 7.7
         },
         "cappedHours": 1
       },
       {
         "name": "elastic/elasticsearch",
-        "prs": 9572,
-        "scored": 9488,
+        "prs": 9690,
+        "scored": 9604,
         "counts": {
-          "organic": 8527,
-          "mixed": 779,
-          "automation": 182,
-          "insufficient-data": 84
+          "organic": 8623,
+          "mixed": 790,
+          "automation": 191,
+          "insufficient-data": 86
         },
         "shares": {
-          "organic": 89.9,
+          "organic": 89.8,
           "mixed": 8.2,
-          "automation": 1.9
+          "automation": 2
         },
         "cappedHours": 0
       },
       {
         "name": "oven-sh/bun",
-        "prs": 8893,
-        "scored": 8839,
+        "prs": 8913,
+        "scored": 8857,
         "counts": {
-          "organic": 6884,
-          "mixed": 1237,
-          "automation": 718,
-          "insufficient-data": 54
+          "organic": 6885,
+          "mixed": 1248,
+          "automation": 724,
+          "insufficient-data": 56
         },
         "shares": {
-          "organic": 77.9,
-          "mixed": 14,
-          "automation": 8.1
+          "organic": 77.7,
+          "mixed": 14.1,
+          "automation": 8.2
         },
         "cappedHours": 1
       },
       {
         "name": "getsentry/sentry",
-        "prs": 8224,
-        "scored": 8162,
+        "prs": 8270,
+        "scored": 8208,
         "counts": {
-          "organic": 6574,
-          "mixed": 1014,
-          "automation": 574,
+          "organic": 6589,
+          "mixed": 1044,
+          "automation": 575,
           "insufficient-data": 62
         },
         "shares": {
-          "organic": 80.5,
-          "mixed": 12.4,
+          "organic": 80.3,
+          "mixed": 12.7,
           "automation": 7
         },
         "cappedHours": 0
       },
       {
         "name": "n8n-io/n8n",
-        "prs": 7695,
-        "scored": 7502,
+        "prs": 7757,
+        "scored": 7562,
         "counts": {
-          "organic": 6313,
-          "mixed": 751,
-          "automation": 438,
-          "insufficient-data": 193
+          "organic": 6351,
+          "mixed": 767,
+          "automation": 444,
+          "insufficient-data": 195
         },
         "shares": {
-          "organic": 84.2,
-          "mixed": 10,
-          "automation": 5.8
+          "organic": 84,
+          "mixed": 10.1,
+          "automation": 5.9
         },
         "cappedHours": 1
       },
       {
         "name": "grafana/grafana",
-        "prs": 6927,
-        "scored": 6692,
+        "prs": 7018,
+        "scored": 6781,
         "counts": {
-          "organic": 5636,
-          "mixed": 647,
-          "automation": 409,
-          "insufficient-data": 235
+          "organic": 5663,
+          "mixed": 666,
+          "automation": 452,
+          "insufficient-data": 237
         },
         "shares": {
-          "organic": 84.2,
-          "mixed": 9.7,
-          "automation": 6.1
+          "organic": 83.5,
+          "mixed": 9.8,
+          "automation": 6.7
         },
         "cappedHours": 1
       },
       {
         "name": "lobehub/lobehub",
-        "prs": 6819,
-        "scored": 6772,
+        "prs": 7002,
+        "scored": 6955,
         "counts": {
-          "organic": 3635,
-          "mixed": 1408,
-          "automation": 1729,
+          "organic": 3691,
+          "mixed": 1436,
+          "automation": 1828,
           "insufficient-data": 47
         },
         "shares": {
-          "organic": 53.7,
-          "mixed": 20.8,
-          "automation": 25.5
+          "organic": 53.1,
+          "mixed": 20.6,
+          "automation": 26.3
         },
         "cappedHours": 0
       },
       {
         "name": "python/cpython",
-        "prs": 6281,
-        "scored": 6012,
+        "prs": 6422,
+        "scored": 6147,
         "counts": {
-          "organic": 3351,
-          "mixed": 426,
-          "automation": 2235,
-          "insufficient-data": 269
+          "organic": 3423,
+          "mixed": 445,
+          "automation": 2279,
+          "insufficient-data": 275
         },
         "shares": {
           "organic": 55.7,
-          "mixed": 7.1,
-          "automation": 37.2
+          "mixed": 7.2,
+          "automation": 37.1
         },
         "cappedHours": 2
       },
       {
         "name": "langgenius/dify",
-        "prs": 6191,
-        "scored": 5934,
+        "prs": 6239,
+        "scored": 5976,
         "counts": {
-          "organic": 3150,
-          "mixed": 1215,
-          "automation": 1569,
-          "insufficient-data": 257
+          "organic": 3162,
+          "mixed": 1227,
+          "automation": 1587,
+          "insufficient-data": 263
         },
         "shares": {
-          "organic": 53.1,
+          "organic": 52.9,
           "mixed": 20.5,
-          "automation": 26.4
+          "automation": 26.6
         },
         "cappedHours": 1
       },
       {
         "name": "apache/airflow",
-        "prs": 5843,
-        "scored": 5403,
+        "prs": 5965,
+        "scored": 5513,
         "counts": {
-          "organic": 4161,
-          "mixed": 516,
-          "automation": 726,
-          "insufficient-data": 440
+          "organic": 4223,
+          "mixed": 533,
+          "automation": 757,
+          "insufficient-data": 452
         },
         "shares": {
-          "organic": 77,
-          "mixed": 9.6,
-          "automation": 13.4
+          "organic": 76.6,
+          "mixed": 9.7,
+          "automation": 13.7
         },
         "cappedHours": 0
       },
       {
         "name": "ggml-org/llama.cpp",
-        "prs": 5673,
-        "scored": 4765,
+        "prs": 5818,
+        "scored": 4893,
         "counts": {
-          "organic": 4181,
-          "mixed": 287,
-          "automation": 297,
-          "insufficient-data": 908
+          "organic": 4277,
+          "mixed": 304,
+          "automation": 312,
+          "insufficient-data": 925
         },
         "shares": {
-          "organic": 87.7,
-          "mixed": 6,
-          "automation": 6.2
+          "organic": 87.4,
+          "mixed": 6.2,
+          "automation": 6.4
         },
         "cappedHours": 0
       },
       {
         "name": "flutter/flutter",
-        "prs": 5071,
-        "scored": 4840,
+        "prs": 5157,
+        "scored": 4924,
         "counts": {
-          "organic": 2269,
-          "mixed": 344,
-          "automation": 2227,
-          "insufficient-data": 231
+          "organic": 2280,
+          "mixed": 347,
+          "automation": 2297,
+          "insufficient-data": 233
         },
         "shares": {
-          "organic": 46.9,
-          "mixed": 7.1,
-          "automation": 46
+          "organic": 46.3,
+          "mixed": 7,
+          "automation": 46.6
         },
         "cappedHours": 0
       }
@@ -757,16 +757,16 @@
     "mostOrganic": [
       {
         "name": "paperless-ngx/paperless-ngx",
-        "prs": 437,
-        "scored": 412,
+        "prs": 449,
+        "scored": 424,
         "counts": {
-          "organic": 401,
+          "organic": 413,
           "mixed": 3,
           "automation": 8,
           "insufficient-data": 25
         },
         "shares": {
-          "organic": 97.3,
+          "organic": 97.4,
           "mixed": 0.7,
           "automation": 1.9
         },
@@ -774,30 +774,30 @@
       },
       {
         "name": "rabbitmq/rabbitmq-server",
-        "prs": 654,
-        "scored": 635,
+        "prs": 665,
+        "scored": 645,
         "counts": {
-          "organic": 614,
+          "organic": 624,
           "mixed": 13,
           "automation": 8,
-          "insufficient-data": 19
+          "insufficient-data": 20
         },
         "shares": {
           "organic": 96.7,
           "mixed": 2,
-          "automation": 1.3
+          "automation": 1.2
         },
         "cappedHours": 0
       },
       {
         "name": "godotengine/godot",
-        "prs": 2545,
-        "scored": 2138,
+        "prs": 2575,
+        "scored": 2159,
         "counts": {
-          "organic": 2036,
+          "organic": 2056,
           "mixed": 56,
-          "automation": 46,
-          "insufficient-data": 407
+          "automation": 47,
+          "insufficient-data": 416
         },
         "shares": {
           "organic": 95.2,
@@ -808,103 +808,103 @@
       },
       {
         "name": "cilium/cilium",
-        "prs": 1609,
-        "scored": 1498,
+        "prs": 1618,
+        "scored": 1506,
         "counts": {
-          "organic": 1416,
+          "organic": 1419,
           "mixed": 30,
-          "automation": 52,
-          "insufficient-data": 111
+          "automation": 57,
+          "insufficient-data": 112
         },
         "shares": {
-          "organic": 94.5,
+          "organic": 94.2,
           "mixed": 2,
-          "automation": 3.5
+          "automation": 3.8
         },
         "cappedHours": 0
       },
       {
         "name": "plausible/analytics",
-        "prs": 309,
-        "scored": 302,
+        "prs": 318,
+        "scored": 311,
         "counts": {
-          "organic": 285,
+          "organic": 293,
           "mixed": 2,
-          "automation": 15,
+          "automation": 16,
           "insufficient-data": 7
         },
         "shares": {
-          "organic": 94.4,
-          "mixed": 0.7,
-          "automation": 5
+          "organic": 94.2,
+          "mixed": 0.6,
+          "automation": 5.1
         },
         "cappedHours": 0
       },
       {
         "name": "bluesky-social/atproto",
-        "prs": 563,
-        "scored": 550,
+        "prs": 566,
+        "scored": 553,
         "counts": {
-          "organic": 511,
+          "organic": 514,
           "mixed": 24,
           "automation": 15,
           "insufficient-data": 13
         },
         "shares": {
           "organic": 92.9,
-          "mixed": 4.4,
+          "mixed": 4.3,
           "automation": 2.7
         },
         "cappedHours": 0
       },
       {
         "name": "grafana/mimir",
-        "prs": 970,
-        "scored": 930,
+        "prs": 993,
+        "scored": 952,
         "counts": {
-          "organic": 858,
-          "mixed": 14,
-          "automation": 58,
-          "insufficient-data": 40
+          "organic": 877,
+          "mixed": 16,
+          "automation": 59,
+          "insufficient-data": 41
         },
         "shares": {
-          "organic": 92.3,
-          "mixed": 1.5,
+          "organic": 92.1,
+          "mixed": 1.7,
           "automation": 6.2
         },
         "cappedHours": 0
       },
       {
-        "name": "apache/flink",
-        "prs": 1404,
-        "scored": 1282,
+        "name": "wazuh/wazuh",
+        "prs": 1689,
+        "scored": 1647,
         "counts": {
-          "organic": 1182,
-          "mixed": 65,
-          "automation": 35,
-          "insufficient-data": 122
+          "organic": 1514,
+          "mixed": 66,
+          "automation": 67,
+          "insufficient-data": 42
         },
         "shares": {
-          "organic": 92.2,
-          "mixed": 5.1,
-          "automation": 2.7
+          "organic": 91.9,
+          "mixed": 4,
+          "automation": 4.1
         },
         "cappedHours": 0
       },
       {
-        "name": "wazuh/wazuh",
-        "prs": 1668,
-        "scored": 1627,
+        "name": "apache/flink",
+        "prs": 1433,
+        "scored": 1306,
         "counts": {
-          "organic": 1498,
-          "mixed": 66,
-          "automation": 63,
-          "insufficient-data": 41
+          "organic": 1197,
+          "mixed": 72,
+          "automation": 37,
+          "insufficient-data": 127
         },
         "shares": {
-          "organic": 92.1,
-          "mixed": 4.1,
-          "automation": 3.9
+          "organic": 91.7,
+          "mixed": 5.5,
+          "automation": 2.8
         },
         "cappedHours": 0
       },
@@ -929,189 +929,189 @@
     "mostAutomated": [
       {
         "name": "date-fns/date-fns",
-        "prs": 391,
-        "scored": 342,
+        "prs": 416,
+        "scored": 365,
         "counts": {
-          "organic": 68,
-          "mixed": 40,
-          "automation": 234,
-          "insufficient-data": 49
+          "organic": 70,
+          "mixed": 42,
+          "automation": 253,
+          "insufficient-data": 51
         },
         "shares": {
-          "organic": 19.9,
-          "mixed": 11.7,
-          "automation": 68.4
+          "organic": 19.2,
+          "mixed": 11.5,
+          "automation": 69.3
         },
         "cappedHours": 0
       },
       {
         "name": "sharkdp/bat",
-        "prs": 426,
-        "scored": 401,
+        "prs": 446,
+        "scored": 421,
         "counts": {
-          "organic": 74,
-          "mixed": 60,
-          "automation": 267,
+          "organic": 76,
+          "mixed": 61,
+          "automation": 284,
           "insufficient-data": 25
         },
         "shares": {
-          "organic": 18.5,
-          "mixed": 15,
-          "automation": 66.6
+          "organic": 18.1,
+          "mixed": 14.5,
+          "automation": 67.5
+        },
+        "cappedHours": 0
+      },
+      {
+        "name": "apache/echarts",
+        "prs": 326,
+        "scored": 306,
+        "counts": {
+          "organic": 67,
+          "mixed": 36,
+          "automation": 203,
+          "insufficient-data": 20
+        },
+        "shares": {
+          "organic": 21.9,
+          "mixed": 11.8,
+          "automation": 66.3
         },
         "cappedHours": 0
       },
       {
         "name": "sequelize/sequelize",
-        "prs": 358,
-        "scored": 340,
+        "prs": 364,
+        "scored": 346,
         "counts": {
           "organic": 72,
-          "mixed": 46,
-          "automation": 222,
+          "mixed": 47,
+          "automation": 227,
           "insufficient-data": 18
         },
         "shares": {
-          "organic": 21.2,
-          "mixed": 13.5,
-          "automation": 65.3
+          "organic": 20.8,
+          "mixed": 13.6,
+          "automation": 65.6
+        },
+        "cappedHours": 0
+      },
+      {
+        "name": "modelscope/funasr",
+        "prs": 884,
+        "scored": 871,
+        "counts": {
+          "organic": 262,
+          "mixed": 54,
+          "automation": 555,
+          "insufficient-data": 13
+        },
+        "shares": {
+          "organic": 30.1,
+          "mixed": 6.2,
+          "automation": 63.7
         },
         "cappedHours": 0
       },
       {
         "name": "trpc/trpc",
-        "prs": 701,
-        "scored": 686,
+        "prs": 706,
+        "scored": 691,
         "counts": {
           "organic": 122,
           "mixed": 133,
-          "automation": 431,
+          "automation": 436,
           "insufficient-data": 15
         },
         "shares": {
-          "organic": 17.8,
-          "mixed": 19.4,
-          "automation": 62.8
+          "organic": 17.7,
+          "mixed": 19.2,
+          "automation": 63.1
         },
         "cappedHours": 0
       },
       {
         "name": "openclaw/openclaw",
-        "prs": 67790,
-        "scored": 66558,
+        "prs": 69019,
+        "scored": 67770,
         "counts": {
-          "organic": 16996,
-          "mixed": 8658,
-          "automation": 40904,
-          "insufficient-data": 1232
+          "organic": 17402,
+          "mixed": 8791,
+          "automation": 41577,
+          "insufficient-data": 1249
         },
         "shares": {
-          "organic": 25.5,
+          "organic": 25.7,
           "mixed": 13,
-          "automation": 61.5
+          "automation": 61.4
         },
-        "cappedHours": 946
-      },
-      {
-        "name": "modelscope/funasr",
-        "prs": 800,
-        "scored": 787,
-        "counts": {
-          "organic": 256,
-          "mixed": 54,
-          "automation": 477,
-          "insufficient-data": 13
-        },
-        "shares": {
-          "organic": 32.5,
-          "mixed": 6.9,
-          "automation": 60.6
-        },
-        "cappedHours": 0
+        "cappedHours": 965
       },
       {
         "name": "microsoft/semantic-kernel",
-        "prs": 474,
-        "scored": 463,
+        "prs": 480,
+        "scored": 469,
         "counts": {
-          "organic": 150,
+          "organic": 151,
           "mixed": 40,
-          "automation": 273,
+          "automation": 278,
           "insufficient-data": 11
         },
         "shares": {
-          "organic": 32.4,
-          "mixed": 8.6,
-          "automation": 59
-        },
-        "cappedHours": 0
-      },
-      {
-        "name": "lancedb/lancedb",
-        "prs": 2613,
-        "scored": 2568,
-        "counts": {
-          "organic": 702,
-          "mixed": 400,
-          "automation": 1466,
-          "insufficient-data": 45
-        },
-        "shares": {
-          "organic": 27.3,
-          "mixed": 15.6,
-          "automation": 57.1
+          "organic": 32.2,
+          "mixed": 8.5,
+          "automation": 59.3
         },
         "cappedHours": 0
       },
       {
         "name": "chroma-core/chroma",
-        "prs": 387,
-        "scored": 363,
+        "prs": 405,
+        "scored": 381,
         "counts": {
-          "organic": 84,
+          "organic": 86,
           "mixed": 74,
-          "automation": 205,
+          "automation": 221,
           "insufficient-data": 24
         },
         "shares": {
-          "organic": 23.1,
-          "mixed": 20.4,
-          "automation": 56.5
+          "organic": 22.6,
+          "mixed": 19.4,
+          "automation": 58
         },
         "cappedHours": 0
       },
       {
-        "name": "anthropics/skills",
-        "prs": 514,
-        "scored": 416,
+        "name": "lancedb/lancedb",
+        "prs": 2639,
+        "scored": 2594,
         "counts": {
-          "organic": 149,
-          "mixed": 33,
-          "automation": 234,
-          "insufficient-data": 98
+          "organic": 706,
+          "mixed": 405,
+          "automation": 1483,
+          "insufficient-data": 45
         },
         "shares": {
-          "organic": 35.8,
-          "mixed": 7.9,
-          "automation": 56.3
+          "organic": 27.2,
+          "mixed": 15.6,
+          "automation": 57.2
         },
         "cappedHours": 0
       }
     ],
     "withoutBusiest": {
       "excluded": "openclaw/openclaw",
-      "prs": 554558,
-      "scored": 524487,
+      "prs": 565824,
+      "scored": 535194,
       "counts": {
-        "organic": 345242,
-        "mixed": 72483,
-        "automation": 106762,
-        "insufficient-data": 30071
+        "organic": 349554,
+        "mixed": 74819,
+        "automation": 110821,
+        "insufficient-data": 30630
       },
       "shares": {
-        "organic": 65.8,
-        "mixed": 13.8,
-        "automation": 20.4
+        "organic": 65.3,
+        "mixed": 14,
+        "automation": 20.7
       }
     }
   },
@@ -1119,733 +1119,733 @@
     {
       "name": "LLM apps & agent frameworks",
       "group": "AI & ML",
-      "prs": 106980,
-      "scored": 103904,
+      "prs": 108808,
+      "scored": 105695,
       "counts": {
-        "organic": 36035,
-        "mixed": 15331,
-        "automation": 52538,
-        "insufficient-data": 3076
+        "organic": 36642,
+        "mixed": 15582,
+        "automation": 53471,
+        "insufficient-data": 3113
       },
       "shares": {
         "organic": 34.7,
-        "mixed": 14.8,
+        "mixed": 14.7,
         "automation": 50.6
       }
     },
     {
       "name": "LLM serving & inference",
       "group": "AI & ML",
-      "prs": 63740,
-      "scored": 57605,
+      "prs": 65521,
+      "scored": 59248,
       "counts": {
-        "organic": 36964,
-        "mixed": 9818,
-        "automation": 10823,
-        "insufficient-data": 6135
+        "organic": 37745,
+        "mixed": 10264,
+        "automation": 11239,
+        "insufficient-data": 6273
       },
       "shares": {
-        "organic": 64.2,
-        "mixed": 17,
-        "automation": 18.8
+        "organic": 63.7,
+        "mixed": 17.3,
+        "automation": 19
       }
     },
     {
       "name": "Databases & data stores",
       "group": "Data",
-      "prs": 59810,
-      "scored": 58002,
+      "prs": 61281,
+      "scored": 59439,
       "counts": {
-        "organic": 38427,
-        "mixed": 8300,
-        "automation": 11275,
-        "insufficient-data": 1808
+        "organic": 39093,
+        "mixed": 8575,
+        "automation": 11771,
+        "insufficient-data": 1842
       },
       "shares": {
-        "organic": 66.3,
-        "mixed": 14.3,
-        "automation": 19.4
+        "organic": 65.8,
+        "mixed": 14.4,
+        "automation": 19.8
       }
     },
     {
       "name": "Observability & analytics",
       "group": "Infrastructure",
-      "prs": 48711,
-      "scored": 47928,
+      "prs": 49063,
+      "scored": 48271,
       "counts": {
-        "organic": 36462,
-        "mixed": 5925,
-        "automation": 5541,
-        "insufficient-data": 783
+        "organic": 36570,
+        "mixed": 6004,
+        "automation": 5697,
+        "insufficient-data": 792
       },
       "shares": {
-        "organic": 76.1,
+        "organic": 75.8,
         "mixed": 12.4,
-        "automation": 11.6
+        "automation": 11.8
       }
     },
     {
       "name": "Languages, runtimes & systems",
       "group": "Languages & runtimes",
-      "prs": 31044,
-      "scored": 30076,
+      "prs": 31431,
+      "scored": 30440,
       "counts": {
-        "organic": 22845,
-        "mixed": 2696,
-        "automation": 4535,
-        "insufficient-data": 968
+        "organic": 23066,
+        "mixed": 2744,
+        "automation": 4630,
+        "insufficient-data": 991
       },
       "shares": {
-        "organic": 76,
+        "organic": 75.8,
         "mixed": 9,
-        "automation": 15.1
+        "automation": 15.2
       }
     },
     {
       "name": "Self-hosted apps & productivity",
       "group": "Apps & more",
-      "prs": 25543,
-      "scored": 24105,
+      "prs": 26077,
+      "scored": 24614,
       "counts": {
-        "organic": 15089,
-        "mixed": 3511,
-        "automation": 5505,
-        "insufficient-data": 1438
+        "organic": 15374,
+        "mixed": 3649,
+        "automation": 5591,
+        "insufficient-data": 1463
       },
       "shares": {
-        "organic": 62.6,
-        "mixed": 14.6,
-        "automation": 22.8
+        "organic": 62.5,
+        "mixed": 14.8,
+        "automation": 22.7
       }
     },
     {
       "name": "AI/ML frameworks & training",
       "group": "AI & ML",
-      "prs": 20609,
-      "scored": 19238,
+      "prs": 20977,
+      "scored": 19594,
       "counts": {
-        "organic": 12502,
-        "mixed": 2290,
-        "automation": 4446,
-        "insufficient-data": 1371
+        "organic": 12651,
+        "mixed": 2378,
+        "automation": 4565,
+        "insufficient-data": 1383
       },
       "shares": {
-        "organic": 65,
-        "mixed": 11.9,
-        "automation": 23.1
-      }
-    },
-    {
-      "name": "Cloud native & DevOps",
-      "group": "Infrastructure",
-      "prs": 19715,
-      "scored": 18375,
-      "counts": {
-        "organic": 14152,
-        "mixed": 1481,
-        "automation": 2742,
-        "insufficient-data": 1340
-      },
-      "shares": {
-        "organic": 77,
-        "mixed": 8.1,
-        "automation": 14.9
+        "organic": 64.6,
+        "mixed": 12.1,
+        "automation": 23.3
       }
     },
     {
       "name": "Backend frameworks",
       "group": "Backend",
-      "prs": 19606,
-      "scored": 18335,
+      "prs": 20260,
+      "scored": 18967,
       "counts": {
-        "organic": 10126,
-        "mixed": 2372,
-        "automation": 5837,
-        "insufficient-data": 1271
+        "organic": 10294,
+        "mixed": 2462,
+        "automation": 6211,
+        "insufficient-data": 1293
       },
       "shares": {
-        "organic": 55.2,
-        "mixed": 12.9,
-        "automation": 31.8
+        "organic": 54.3,
+        "mixed": 13,
+        "automation": 32.7
+      }
+    },
+    {
+      "name": "Cloud native & DevOps",
+      "group": "Infrastructure",
+      "prs": 20023,
+      "scored": 18659,
+      "counts": {
+        "organic": 14269,
+        "mixed": 1525,
+        "automation": 2865,
+        "insufficient-data": 1364
+      },
+      "shares": {
+        "organic": 76.5,
+        "mixed": 8.2,
+        "automation": 15.4
       }
     },
     {
       "name": "Editors & language servers",
       "group": "Tooling",
-      "prs": 17999,
-      "scored": 17027,
+      "prs": 18187,
+      "scored": 17202,
       "counts": {
-        "organic": 14234,
-        "mixed": 1165,
-        "automation": 1628,
-        "insufficient-data": 972
+        "organic": 14329,
+        "mixed": 1208,
+        "automation": 1665,
+        "insufficient-data": 985
       },
       "shares": {
-        "organic": 83.6,
-        "mixed": 6.8,
-        "automation": 9.6
+        "organic": 83.3,
+        "mixed": 7,
+        "automation": 9.7
       }
     },
     {
       "name": "Build tools & bundlers",
       "group": "Tooling",
-      "prs": 16161,
-      "scored": 15841,
+      "prs": 16506,
+      "scored": 16178,
       "counts": {
-        "organic": 7516,
-        "mixed": 3463,
-        "automation": 4862,
-        "insufficient-data": 320
+        "organic": 7574,
+        "mixed": 3571,
+        "automation": 5033,
+        "insufficient-data": 328
       },
       "shares": {
-        "organic": 47.4,
-        "mixed": 21.9,
-        "automation": 30.7
+        "organic": 46.8,
+        "mixed": 22.1,
+        "automation": 31.1
       }
     },
     {
       "name": "Data & streaming infrastructure",
       "group": "Data",
-      "prs": 16079,
-      "scored": 14879,
+      "prs": 16480,
+      "scored": 15257,
       "counts": {
-        "organic": 11284,
-        "mixed": 1733,
-        "automation": 1862,
-        "insufficient-data": 1200
+        "organic": 11473,
+        "mixed": 1789,
+        "automation": 1995,
+        "insufficient-data": 1223
       },
       "shares": {
-        "organic": 75.8,
-        "mixed": 11.6,
-        "automation": 12.5
+        "organic": 75.2,
+        "mixed": 11.7,
+        "automation": 13.1
       }
     },
     {
       "name": "Desktop & mobile",
       "group": "Apps & more",
-      "prs": 15725,
-      "scored": 14619,
+      "prs": 15924,
+      "scored": 14807,
       "counts": {
-        "organic": 9046,
-        "mixed": 1818,
-        "automation": 3755,
-        "insufficient-data": 1106
+        "organic": 9121,
+        "mixed": 1839,
+        "automation": 3847,
+        "insufficient-data": 1117
       },
       "shares": {
-        "organic": 61.9,
+        "organic": 61.6,
         "mixed": 12.4,
-        "automation": 25.7
+        "automation": 26
       }
     },
     {
       "name": "Low-code & workflow automation",
       "group": "Apps & more",
-      "prs": 15686,
-      "scored": 15299,
+      "prs": 15874,
+      "scored": 15484,
       "counts": {
-        "organic": 12544,
-        "mixed": 1594,
-        "automation": 1161,
-        "insufficient-data": 387
+        "organic": 12653,
+        "mixed": 1639,
+        "automation": 1192,
+        "insufficient-data": 390
       },
       "shares": {
-        "organic": 82,
-        "mixed": 10.4,
-        "automation": 7.6
+        "organic": 81.7,
+        "mixed": 10.6,
+        "automation": 7.7
       }
     },
     {
       "name": "CMS, commerce & backend platforms",
       "group": "Backend",
-      "prs": 14312,
-      "scored": 13483,
+      "prs": 14593,
+      "scored": 13757,
       "counts": {
-        "organic": 8625,
-        "mixed": 1899,
-        "automation": 2959,
-        "insufficient-data": 829
+        "organic": 8709,
+        "mixed": 1947,
+        "automation": 3101,
+        "insufficient-data": 836
       },
       "shares": {
-        "organic": 64,
-        "mixed": 14.1,
-        "automation": 21.9
+        "organic": 63.3,
+        "mixed": 14.2,
+        "automation": 22.5
       }
     },
     {
       "name": "Data science & notebooks",
       "group": "Data",
-      "prs": 11522,
-      "scored": 10884,
+      "prs": 11755,
+      "scored": 11101,
       "counts": {
-        "organic": 7890,
-        "mixed": 1368,
-        "automation": 1626,
-        "insufficient-data": 638
+        "organic": 7994,
+        "mixed": 1423,
+        "automation": 1684,
+        "insufficient-data": 654
       },
       "shares": {
-        "organic": 72.5,
-        "mixed": 12.6,
-        "automation": 14.9
+        "organic": 72,
+        "mixed": 12.8,
+        "automation": 15.2
       }
     },
     {
       "name": "Linting, formatting & monorepo tooling",
       "group": "Tooling",
-      "prs": 11238,
-      "scored": 10854,
+      "prs": 11394,
+      "scored": 11000,
       "counts": {
-        "organic": 6022,
-        "mixed": 1565,
-        "automation": 3267,
-        "insufficient-data": 384
+        "organic": 6079,
+        "mixed": 1590,
+        "automation": 3331,
+        "insufficient-data": 394
       },
       "shares": {
-        "organic": 55.5,
-        "mixed": 14.4,
-        "automation": 30.1
+        "organic": 55.3,
+        "mixed": 14.5,
+        "automation": 30.3
       }
     },
     {
       "name": "Package & version managers",
       "group": "Tooling",
-      "prs": 10855,
-      "scored": 10600,
+      "prs": 11167,
+      "scored": 10908,
       "counts": {
-        "organic": 7178,
-        "mixed": 1694,
-        "automation": 1728,
-        "insufficient-data": 255
+        "organic": 7276,
+        "mixed": 1863,
+        "automation": 1769,
+        "insufficient-data": 259
       },
       "shares": {
-        "organic": 67.7,
-        "mixed": 16,
-        "automation": 16.3
+        "organic": 66.7,
+        "mixed": 17.1,
+        "automation": 16.2
       }
     },
     {
       "name": "Graphics, 3D & visualization",
       "group": "Apps & more",
-      "prs": 9965,
-      "scored": 9382,
+      "prs": 10215,
+      "scored": 9606,
       "counts": {
-        "organic": 5208,
-        "mixed": 1813,
-        "automation": 2361,
-        "insufficient-data": 583
+        "organic": 5241,
+        "mixed": 1856,
+        "automation": 2509,
+        "insufficient-data": 609
       },
       "shares": {
-        "organic": 55.5,
+        "organic": 54.6,
         "mixed": 19.3,
-        "automation": 25.2
+        "automation": 26.1
       }
     },
     {
       "name": "Security, auth & identity",
       "group": "Infrastructure",
-      "prs": 9172,
-      "scored": 8620,
+      "prs": 9313,
+      "scored": 8751,
       "counts": {
-        "organic": 6352,
-        "mixed": 812,
-        "automation": 1456,
-        "insufficient-data": 552
+        "organic": 6411,
+        "mixed": 818,
+        "automation": 1522,
+        "insufficient-data": 562
       },
       "shares": {
-        "organic": 73.7,
-        "mixed": 9.4,
-        "automation": 16.9
+        "organic": 73.3,
+        "mixed": 9.3,
+        "automation": 17.4
       }
     },
     {
       "name": "Vector databases & retrieval",
       "group": "AI & ML",
-      "prs": 8893,
-      "scored": 8686,
+      "prs": 9089,
+      "scored": 8880,
       "counts": {
-        "organic": 4915,
-        "mixed": 1671,
-        "automation": 2100,
-        "insufficient-data": 207
+        "organic": 4958,
+        "mixed": 1773,
+        "automation": 2149,
+        "insufficient-data": 209
       },
       "shares": {
-        "organic": 56.6,
-        "mixed": 19.2,
+        "organic": 55.8,
+        "mixed": 20,
         "automation": 24.2
       }
     },
     {
       "name": "Meta-frameworks & SSR",
       "group": "Frontend",
-      "prs": 8604,
-      "scored": 8230,
+      "prs": 8718,
+      "scored": 8338,
       "counts": {
-        "organic": 5181,
-        "mixed": 1466,
-        "automation": 1583,
-        "insufficient-data": 374
+        "organic": 5218,
+        "mixed": 1510,
+        "automation": 1610,
+        "insufficient-data": 380
       },
       "shares": {
-        "organic": 63,
-        "mixed": 17.8,
-        "automation": 19.2
+        "organic": 62.6,
+        "mixed": 18.1,
+        "automation": 19.3
       }
     },
     {
       "name": "Frontend frameworks",
       "group": "Frontend",
-      "prs": 7544,
-      "scored": 7234,
+      "prs": 7745,
+      "scored": 7427,
       "counts": {
-        "organic": 4417,
-        "mixed": 1244,
-        "automation": 1573,
-        "insufficient-data": 310
+        "organic": 4472,
+        "mixed": 1280,
+        "automation": 1675,
+        "insufficient-data": 318
       },
       "shares": {
-        "organic": 61.1,
+        "organic": 60.2,
         "mixed": 17.2,
-        "automation": 21.7
+        "automation": 22.6
       }
     },
     {
       "name": "Learning resources & collections",
       "group": "Apps & more",
-      "prs": 6242,
-      "scored": 4479,
+      "prs": 6411,
+      "scored": 4606,
       "counts": {
-        "organic": 2587,
-        "mixed": 551,
-        "automation": 1341,
-        "insufficient-data": 1763
+        "organic": 2641,
+        "mixed": 563,
+        "automation": 1402,
+        "insufficient-data": 1805
       },
       "shares": {
-        "organic": 57.8,
-        "mixed": 12.3,
-        "automation": 29.9
+        "organic": 57.3,
+        "mixed": 12.2,
+        "automation": 30.4
       }
     },
     {
       "name": "UI components & design systems",
       "group": "Frontend",
-      "prs": 6073,
-      "scored": 5524,
+      "prs": 6225,
+      "scored": 5659,
       "counts": {
-        "organic": 3364,
-        "mixed": 848,
-        "automation": 1312,
-        "insufficient-data": 549
+        "organic": 3422,
+        "mixed": 871,
+        "automation": 1366,
+        "insufficient-data": 566
       },
       "shares": {
-        "organic": 60.9,
+        "organic": 60.5,
         "mixed": 15.4,
-        "automation": 23.8
+        "automation": 24.1
       }
     },
     {
       "name": "Testing & browser automation",
       "group": "Tooling",
-      "prs": 5437,
-      "scored": 5139,
+      "prs": 5654,
+      "scored": 5352,
       "counts": {
-        "organic": 3062,
-        "mixed": 991,
-        "automation": 1086,
-        "insufficient-data": 298
+        "organic": 3119,
+        "mixed": 1057,
+        "automation": 1176,
+        "insufficient-data": 302
       },
       "shares": {
-        "organic": 59.6,
-        "mixed": 19.3,
-        "automation": 21.1
+        "organic": 58.3,
+        "mixed": 19.7,
+        "automation": 22
       }
     },
     {
       "name": "Speech, audio & generative media",
       "group": "AI & ML",
-      "prs": 4956,
-      "scored": 4671,
+      "prs": 5184,
+      "scored": 4893,
       "counts": {
-        "organic": 3061,
-        "mixed": 539,
-        "automation": 1071,
-        "insufficient-data": 285
+        "organic": 3128,
+        "mixed": 563,
+        "automation": 1202,
+        "insufficient-data": 291
       },
       "shares": {
-        "organic": 65.5,
+        "organic": 63.9,
         "mixed": 11.5,
-        "automation": 22.9
+        "automation": 24.6
       }
     },
     {
       "name": "Game engines & games",
       "group": "Apps & more",
-      "prs": 4661,
-      "scored": 4030,
+      "prs": 4747,
+      "scored": 4104,
       "counts": {
-        "organic": 3636,
-        "mixed": 191,
-        "automation": 203,
-        "insufficient-data": 631
+        "organic": 3695,
+        "mixed": 194,
+        "automation": 215,
+        "insufficient-data": 643
       },
       "shares": {
-        "organic": 90.2,
+        "organic": 90,
         "mixed": 4.7,
-        "automation": 5
+        "automation": 5.2
       }
     },
     {
       "name": "State management & data fetching",
       "group": "Frontend",
-      "prs": 4134,
-      "scored": 3966,
+      "prs": 4306,
+      "scored": 4134,
       "counts": {
-        "organic": 2041,
-        "mixed": 673,
-        "automation": 1252,
-        "insufficient-data": 168
+        "organic": 2100,
+        "mixed": 702,
+        "automation": 1332,
+        "insufficient-data": 172
       },
       "shares": {
-        "organic": 51.5,
+        "organic": 50.8,
         "mixed": 17,
-        "automation": 31.6
+        "automation": 32.2
       }
     },
     {
       "name": "Infrastructure as code",
       "group": "Infrastructure",
-      "prs": 4015,
-      "scored": 3684,
+      "prs": 4091,
+      "scored": 3752,
       "counts": {
-        "organic": 2697,
-        "mixed": 405,
-        "automation": 582,
-        "insufficient-data": 331
+        "organic": 2720,
+        "mixed": 425,
+        "automation": 607,
+        "insufficient-data": 339
       },
       "shares": {
-        "organic": 73.2,
-        "mixed": 11,
-        "automation": 15.8
+        "organic": 72.5,
+        "mixed": 11.3,
+        "automation": 16.2
       }
     },
     {
       "name": "CLI & TUI tools",
       "group": "Tooling",
-      "prs": 3730,
-      "scored": 3526,
+      "prs": 3869,
+      "scored": 3661,
       "counts": {
-        "organic": 1679,
-        "mixed": 364,
-        "automation": 1483,
-        "insufficient-data": 204
+        "organic": 1705,
+        "mixed": 368,
+        "automation": 1588,
+        "insufficient-data": 208
       },
       "shares": {
-        "organic": 47.6,
-        "mixed": 10.3,
-        "automation": 42.1
+        "organic": 46.6,
+        "mixed": 10.1,
+        "automation": 43.4
       }
     },
     {
       "name": "APIs & networking",
       "group": "Backend",
-      "prs": 3720,
-      "scored": 3537,
+      "prs": 3787,
+      "scored": 3602,
       "counts": {
-        "organic": 2216,
-        "mixed": 372,
-        "automation": 949,
-        "insufficient-data": 183
+        "organic": 2237,
+        "mixed": 375,
+        "automation": 990,
+        "insufficient-data": 185
       },
       "shares": {
-        "organic": 62.7,
-        "mixed": 10.5,
-        "automation": 26.8
+        "organic": 62.1,
+        "mixed": 10.4,
+        "automation": 27.5
       }
     },
     {
       "name": "Vue & Nuxt ecosystem",
       "group": "Frontend",
-      "prs": 3328,
-      "scored": 3148,
+      "prs": 3435,
+      "scored": 3253,
       "counts": {
-        "organic": 1907,
-        "mixed": 339,
-        "automation": 902,
-        "insufficient-data": 180
+        "organic": 1947,
+        "mixed": 346,
+        "automation": 960,
+        "insufficient-data": 182
       },
       "shares": {
-        "organic": 60.6,
-        "mixed": 10.8,
-        "automation": 28.7
+        "organic": 59.9,
+        "mixed": 10.6,
+        "automation": 29.5
       }
     },
     {
       "name": "ORMs & query builders",
       "group": "Data",
-      "prs": 2879,
-      "scored": 2688,
+      "prs": 2954,
+      "scored": 2762,
       "counts": {
-        "organic": 1325,
-        "mixed": 362,
-        "automation": 1001,
-        "insufficient-data": 191
+        "organic": 1353,
+        "mixed": 369,
+        "automation": 1040,
+        "insufficient-data": 192
       },
       "shares": {
-        "organic": 49.3,
-        "mixed": 13.5,
-        "automation": 37.2
+        "organic": 49,
+        "mixed": 13.4,
+        "automation": 37.7
       }
     },
     {
       "name": "Docs & presentation",
       "group": "Apps & more",
-      "prs": 1238,
-      "scored": 1175,
+      "prs": 1282,
+      "scored": 1219,
       "counts": {
-        "organic": 552,
-        "mixed": 280,
-        "automation": 343,
+        "organic": 559,
+        "mixed": 288,
+        "automation": 372,
         "insufficient-data": 63
       },
       "shares": {
-        "organic": 47,
-        "mixed": 23.8,
-        "automation": 29.2
+        "organic": 45.9,
+        "mixed": 23.6,
+        "automation": 30.5
       }
     },
     {
       "name": "Utilities & validation",
       "group": "Backend",
-      "prs": 1144,
-      "scored": 1066,
+      "prs": 1188,
+      "scored": 1107,
       "counts": {
-        "organic": 507,
-        "mixed": 118,
-        "automation": 441,
-        "insufficient-data": 78
+        "organic": 517,
+        "mixed": 121,
+        "automation": 469,
+        "insufficient-data": 81
       },
       "shares": {
-        "organic": 47.6,
-        "mixed": 11.1,
-        "automation": 41.4
+        "organic": 46.7,
+        "mixed": 10.9,
+        "automation": 42.4
       }
     },
     {
       "name": "CSS & styling",
       "group": "Frontend",
-      "prs": 845,
-      "scored": 818,
+      "prs": 876,
+      "scored": 849,
       "counts": {
-        "organic": 458,
+        "organic": 469,
         "mixed": 49,
-        "automation": 311,
+        "automation": 331,
         "insufficient-data": 27
       },
       "shares": {
-        "organic": 56,
-        "mixed": 6,
-        "automation": 38
+        "organic": 55.2,
+        "mixed": 5.8,
+        "automation": 39
       }
     }
   ],
   "accounts": {
-    "approximateCount": 61170,
-    "withOnePr": 31061,
+    "approximateCount": 62271,
+    "withOnePr": 31579,
     "busiestPrCounts": [
       22548,
-      9060,
-      8140,
+      9216,
+      8292,
       6346,
-      5864,
+      6027,
       3827,
-      3304,
-      2835,
-      2438,
-      2385
+      3521,
+      2988,
+      2496,
+      2425
     ],
     "busiestShare": 10.7,
     "byAge": [
       {
         "label": "under 30 days",
         "shareOfPrs": 1.1,
-        "prs": 6975,
-        "scored": 5492,
+        "prs": 7088,
+        "scored": 5562,
         "counts": {
-          "organic": 659,
-          "mixed": 532,
-          "automation": 4301,
-          "insufficient-data": 1483
+          "organic": 668,
+          "mixed": 546,
+          "automation": 4348,
+          "insufficient-data": 1526
         },
         "shares": {
           "organic": 12,
-          "mixed": 9.7,
-          "automation": 78.3
+          "mixed": 9.8,
+          "automation": 78.2
         }
       },
       {
         "label": "30 days to 1 year",
         "shareOfPrs": 8.8,
-        "prs": 54618,
-        "scored": 51325,
+        "prs": 56141,
+        "scored": 52803,
         "counts": {
-          "organic": 21943,
-          "mixed": 9242,
-          "automation": 20140,
-          "insufficient-data": 3293
+          "organic": 22345,
+          "mixed": 9492,
+          "automation": 20966,
+          "insufficient-data": 3338
         },
         "shares": {
-          "organic": 42.8,
+          "organic": 42.3,
           "mixed": 18,
-          "automation": 39.2
+          "automation": 39.7
         }
       },
       {
         "label": "1 to 5 years",
-        "shareOfPrs": 18.3,
-        "prs": 113722,
-        "scored": 104463,
+        "shareOfPrs": 18.4,
+        "prs": 116602,
+        "scored": 107127,
         "counts": {
-          "organic": 59186,
-          "mixed": 14538,
-          "automation": 30739,
-          "insufficient-data": 9259
+          "organic": 60109,
+          "mixed": 15027,
+          "automation": 31991,
+          "insufficient-data": 9475
         },
         "shares": {
-          "organic": 56.7,
-          "mixed": 13.9,
-          "automation": 29.4
+          "organic": 56.1,
+          "mixed": 14,
+          "automation": 29.9
         }
       },
       {
         "label": "5 to 10 years",
         "shareOfPrs": 25,
-        "prs": 155855,
-        "scored": 146717,
+        "prs": 159010,
+        "scored": 149720,
         "counts": {
-          "organic": 95395,
-          "mixed": 19935,
-          "automation": 31387,
-          "insufficient-data": 9138
+          "organic": 96632,
+          "mixed": 20526,
+          "automation": 32562,
+          "insufficient-data": 9290
         },
         "shares": {
-          "organic": 65,
-          "mixed": 13.6,
-          "automation": 21.4
+          "organic": 64.5,
+          "mixed": 13.7,
+          "automation": 21.7
         }
       },
       {
         "label": "over 10 years",
-        "shareOfPrs": 46.8,
-        "prs": 291178,
-        "scored": 283048,
+        "shareOfPrs": 46.6,
+        "prs": 296002,
+        "scored": 287752,
         "counts": {
-          "organic": 185055,
-          "mixed": 36894,
-          "automation": 61099,
-          "insufficient-data": 8130
+          "organic": 187202,
+          "mixed": 38019,
+          "automation": 62531,
+          "insufficient-data": 8250
         },
         "shares": {
-          "organic": 65.4,
-          "mixed": 13,
-          "automation": 21.6
+          "organic": 65.1,
+          "mixed": 13.2,
+          "automation": 21.7
         }
       }
     ]
@@ -1853,141 +1853,349 @@
   "hoursUtc": [
     {
       "hour": 0,
-      "prs": 19236,
-      "scored": 18410,
+      "prs": 19600,
+      "scored": 18763,
       "counts": {
-        "organic": 10443,
-        "mixed": 2790,
-        "automation": 5177,
-        "insufficient-data": 826
+        "organic": 10600,
+        "mixed": 2860,
+        "automation": 5303,
+        "insufficient-data": 837
       },
       "shares": {
-        "organic": 56.7,
+        "organic": 56.5,
         "mixed": 15.2,
-        "automation": 28.1
+        "automation": 28.3
       }
     },
     {
       "hour": 1,
-      "prs": 18389,
-      "scored": 17592,
+      "prs": 18785,
+      "scored": 17968,
       "counts": {
-        "organic": 9566,
-        "mixed": 2699,
-        "automation": 5327,
-        "insufficient-data": 797
+        "organic": 9714,
+        "mixed": 2790,
+        "automation": 5464,
+        "insufficient-data": 817
       },
       "shares": {
-        "organic": 54.4,
-        "mixed": 15.3,
-        "automation": 30.3
-      }
-    },
-    {
-      "hour": 2,
-      "prs": 19051,
-      "scored": 18162,
-      "counts": {
-        "organic": 9933,
-        "mixed": 2713,
-        "automation": 5516,
-        "insufficient-data": 889
-      },
-      "shares": {
-        "organic": 54.7,
-        "mixed": 14.9,
+        "organic": 54.1,
+        "mixed": 15.5,
         "automation": 30.4
       }
     },
     {
-      "hour": 3,
-      "prs": 19430,
-      "scored": 18418,
+      "hour": 2,
+      "prs": 19566,
+      "scored": 18650,
       "counts": {
-        "organic": 10054,
-        "mixed": 2825,
-        "automation": 5539,
-        "insufficient-data": 1012
+        "organic": 10118,
+        "mixed": 2818,
+        "automation": 5714,
+        "insufficient-data": 916
       },
       "shares": {
-        "organic": 54.6,
-        "mixed": 15.3,
-        "automation": 30.1
+        "organic": 54.3,
+        "mixed": 15.1,
+        "automation": 30.6
+      }
+    },
+    {
+      "hour": 3,
+      "prs": 19920,
+      "scored": 18886,
+      "counts": {
+        "organic": 10250,
+        "mixed": 2916,
+        "automation": 5720,
+        "insufficient-data": 1034
+      },
+      "shares": {
+        "organic": 54.3,
+        "mixed": 15.4,
+        "automation": 30.3
       }
     },
     {
       "hour": 4,
-      "prs": 17981,
-      "scored": 17050,
+      "prs": 18483,
+      "scored": 17540,
       "counts": {
-        "organic": 8960,
-        "mixed": 2605,
-        "automation": 5485,
-        "insufficient-data": 931
+        "organic": 9148,
+        "mixed": 2710,
+        "automation": 5682,
+        "insufficient-data": 943
       },
       "shares": {
-        "organic": 52.6,
-        "mixed": 15.3,
-        "automation": 32.2
+        "organic": 52.2,
+        "mixed": 15.5,
+        "automation": 32.4
       }
     },
     {
       "hour": 5,
-      "prs": 18619,
-      "scored": 17617,
+      "prs": 19087,
+      "scored": 18064,
       "counts": {
-        "organic": 9505,
-        "mixed": 2579,
-        "automation": 5533,
-        "insufficient-data": 1002
+        "organic": 9696,
+        "mixed": 2651,
+        "automation": 5717,
+        "insufficient-data": 1023
       },
       "shares": {
-        "organic": 54,
-        "mixed": 14.6,
-        "automation": 31.4
+        "organic": 53.7,
+        "mixed": 14.7,
+        "automation": 31.6
       }
     },
     {
       "hour": 6,
-      "prs": 21586,
-      "scored": 20343,
+      "prs": 22128,
+      "scored": 20857,
       "counts": {
-        "organic": 11596,
-        "mixed": 2965,
-        "automation": 5782,
-        "insufficient-data": 1243
+        "organic": 11760,
+        "mixed": 3102,
+        "automation": 5995,
+        "insufficient-data": 1271
       },
       "shares": {
-        "organic": 57,
-        "mixed": 14.6,
-        "automation": 28.4
+        "organic": 56.4,
+        "mixed": 14.9,
+        "automation": 28.7
       }
     },
     {
       "hour": 7,
-      "prs": 24127,
-      "scored": 22864,
+      "prs": 24709,
+      "scored": 23425,
       "counts": {
-        "organic": 13564,
-        "mixed": 3303,
-        "automation": 5997,
-        "insufficient-data": 1263
+        "organic": 13744,
+        "mixed": 3458,
+        "automation": 6223,
+        "insufficient-data": 1284
       },
       "shares": {
-        "organic": 59.3,
-        "mixed": 14.4,
-        "automation": 26.2
+        "organic": 58.7,
+        "mixed": 14.8,
+        "automation": 26.6
       }
     },
     {
       "hour": 8,
-      "prs": 28068,
-      "scored": 26526,
+      "prs": 28649,
+      "scored": 27081,
       "counts": {
-        "organic": 16469,
-        "mixed": 3553,
-        "automation": 6504,
-        "insufficient-data": 1542
+        "organic": 16679,
+        "mixed": 3685,
+        "automation": 6717,
+        "insufficient-data": 1568
+      },
+      "shares": {
+        "organic": 61.6,
+        "mixed": 13.6,
+        "automation": 24.8
+      }
+    },
+    {
+      "hour": 9,
+      "prs": 30684,
+      "scored": 29002,
+      "counts": {
+        "organic": 18112,
+        "mixed": 3915,
+        "automation": 6975,
+        "insufficient-data": 1682
+      },
+      "shares": {
+        "organic": 62.5,
+        "mixed": 13.5,
+        "automation": 24.1
+      }
+    },
+    {
+      "hour": 10,
+      "prs": 30615,
+      "scored": 29051,
+      "counts": {
+        "organic": 18359,
+        "mixed": 3746,
+        "automation": 6946,
+        "insufficient-data": 1564
+      },
+      "shares": {
+        "organic": 63.2,
+        "mixed": 12.9,
+        "automation": 23.9
+      }
+    },
+    {
+      "hour": 11,
+      "prs": 29321,
+      "scored": 27901,
+      "counts": {
+        "organic": 17568,
+        "mixed": 3776,
+        "automation": 6557,
+        "insufficient-data": 1420
+      },
+      "shares": {
+        "organic": 63,
+        "mixed": 13.5,
+        "automation": 23.5
+      }
+    },
+    {
+      "hour": 12,
+      "prs": 30766,
+      "scored": 29139,
+      "counts": {
+        "organic": 17905,
+        "mixed": 4129,
+        "automation": 7105,
+        "insufficient-data": 1627
+      },
+      "shares": {
+        "organic": 61.4,
+        "mixed": 14.2,
+        "automation": 24.4
+      }
+    },
+    {
+      "hour": 13,
+      "prs": 31887,
+      "scored": 30281,
+      "counts": {
+        "organic": 19500,
+        "mixed": 4067,
+        "automation": 6714,
+        "insufficient-data": 1606
+      },
+      "shares": {
+        "organic": 64.4,
+        "mixed": 13.4,
+        "automation": 22.2
+      }
+    },
+    {
+      "hour": 14,
+      "prs": 33047,
+      "scored": 31393,
+      "counts": {
+        "organic": 20438,
+        "mixed": 3989,
+        "automation": 6966,
+        "insufficient-data": 1654
+      },
+      "shares": {
+        "organic": 65.1,
+        "mixed": 12.7,
+        "automation": 22.2
+      }
+    },
+    {
+      "hour": 15,
+      "prs": 34753,
+      "scored": 33009,
+      "counts": {
+        "organic": 21118,
+        "mixed": 4420,
+        "automation": 7471,
+        "insufficient-data": 1744
+      },
+      "shares": {
+        "organic": 64,
+        "mixed": 13.4,
+        "automation": 22.6
+      }
+    },
+    {
+      "hour": 16,
+      "prs": 33623,
+      "scored": 31998,
+      "counts": {
+        "organic": 20574,
+        "mixed": 4191,
+        "automation": 7233,
+        "insufficient-data": 1625
+      },
+      "shares": {
+        "organic": 64.3,
+        "mixed": 13.1,
+        "automation": 22.6
+      }
+    },
+    {
+      "hour": 17,
+      "prs": 31689,
+      "scored": 30071,
+      "counts": {
+        "organic": 18771,
+        "mixed": 4117,
+        "automation": 7183,
+        "insufficient-data": 1618
+      },
+      "shares": {
+        "organic": 62.4,
+        "mixed": 13.7,
+        "automation": 23.9
+      }
+    },
+    {
+      "hour": 18,
+      "prs": 30425,
+      "scored": 28939,
+      "counts": {
+        "organic": 18038,
+        "mixed": 3720,
+        "automation": 7181,
+        "insufficient-data": 1486
+      },
+      "shares": {
+        "organic": 62.3,
+        "mixed": 12.9,
+        "automation": 24.8
+      }
+    },
+    {
+      "hour": 19,
+      "prs": 29164,
+      "scored": 27699,
+      "counts": {
+        "organic": 17247,
+        "mixed": 3818,
+        "automation": 6634,
+        "insufficient-data": 1465
+      },
+      "shares": {
+        "organic": 62.3,
+        "mixed": 13.8,
+        "automation": 24
+      }
+    },
+    {
+      "hour": 20,
+      "prs": 27137,
+      "scored": 25819,
+      "counts": {
+        "organic": 16328,
+        "mixed": 3381,
+        "automation": 6110,
+        "insufficient-data": 1318
+      },
+      "shares": {
+        "organic": 63.2,
+        "mixed": 13.1,
+        "automation": 23.7
+      }
+    },
+    {
+      "hour": 21,
+      "prs": 25839,
+      "scored": 24511,
+      "counts": {
+        "organic": 15222,
+        "mixed": 3282,
+        "automation": 6007,
+        "insufficient-data": 1328
       },
       "shares": {
         "organic": 62.1,
@@ -1996,401 +2204,193 @@
       }
     },
     {
-      "hour": 9,
-      "prs": 30079,
-      "scored": 28431,
-      "counts": {
-        "organic": 17893,
-        "mixed": 3797,
-        "automation": 6741,
-        "insufficient-data": 1648
-      },
-      "shares": {
-        "organic": 62.9,
-        "mixed": 13.4,
-        "automation": 23.7
-      }
-    },
-    {
-      "hour": 10,
-      "prs": 29995,
-      "scored": 28455,
-      "counts": {
-        "organic": 18131,
-        "mixed": 3616,
-        "automation": 6708,
-        "insufficient-data": 1540
-      },
-      "shares": {
-        "organic": 63.7,
-        "mixed": 12.7,
-        "automation": 23.6
-      }
-    },
-    {
-      "hour": 11,
-      "prs": 28812,
-      "scored": 27427,
-      "counts": {
-        "organic": 17373,
-        "mixed": 3675,
-        "automation": 6379,
-        "insufficient-data": 1385
-      },
-      "shares": {
-        "organic": 63.3,
-        "mixed": 13.4,
-        "automation": 23.3
-      }
-    },
-    {
-      "hour": 12,
-      "prs": 30093,
-      "scored": 28501,
-      "counts": {
-        "organic": 17653,
-        "mixed": 4009,
-        "automation": 6839,
-        "insufficient-data": 1592
-      },
-      "shares": {
-        "organic": 61.9,
-        "mixed": 14.1,
-        "automation": 24
-      }
-    },
-    {
-      "hour": 13,
-      "prs": 31292,
-      "scored": 29709,
-      "counts": {
-        "organic": 19243,
-        "mixed": 3965,
-        "automation": 6501,
-        "insufficient-data": 1583
-      },
-      "shares": {
-        "organic": 64.8,
-        "mixed": 13.3,
-        "automation": 21.9
-      }
-    },
-    {
-      "hour": 14,
-      "prs": 32469,
-      "scored": 30841,
-      "counts": {
-        "organic": 20202,
-        "mixed": 3894,
-        "automation": 6745,
-        "insufficient-data": 1628
-      },
-      "shares": {
-        "organic": 65.5,
-        "mixed": 12.6,
-        "automation": 21.9
-      }
-    },
-    {
-      "hour": 15,
-      "prs": 34173,
-      "scored": 32456,
-      "counts": {
-        "organic": 20880,
-        "mixed": 4313,
-        "automation": 7263,
-        "insufficient-data": 1717
-      },
-      "shares": {
-        "organic": 64.3,
-        "mixed": 13.3,
-        "automation": 22.4
-      }
-    },
-    {
-      "hour": 16,
-      "prs": 33072,
-      "scored": 31477,
-      "counts": {
-        "organic": 20338,
-        "mixed": 4101,
-        "automation": 7038,
-        "insufficient-data": 1595
-      },
-      "shares": {
-        "organic": 64.6,
-        "mixed": 13,
-        "automation": 22.4
-      }
-    },
-    {
-      "hour": 17,
-      "prs": 31047,
-      "scored": 29463,
-      "counts": {
-        "organic": 18537,
-        "mixed": 4006,
-        "automation": 6920,
-        "insufficient-data": 1584
-      },
-      "shares": {
-        "organic": 62.9,
-        "mixed": 13.6,
-        "automation": 23.5
-      }
-    },
-    {
-      "hour": 18,
-      "prs": 29869,
-      "scored": 28413,
-      "counts": {
-        "organic": 17829,
-        "mixed": 3622,
-        "automation": 6962,
-        "insufficient-data": 1456
-      },
-      "shares": {
-        "organic": 62.7,
-        "mixed": 12.7,
-        "automation": 24.5
-      }
-    },
-    {
-      "hour": 19,
-      "prs": 28641,
-      "scored": 27204,
-      "counts": {
-        "organic": 17069,
-        "mixed": 3697,
-        "automation": 6438,
-        "insufficient-data": 1437
-      },
-      "shares": {
-        "organic": 62.7,
-        "mixed": 13.6,
-        "automation": 23.7
-      }
-    },
-    {
-      "hour": 20,
-      "prs": 26719,
-      "scored": 25420,
-      "counts": {
-        "organic": 16181,
-        "mixed": 3292,
-        "automation": 5947,
-        "insufficient-data": 1299
-      },
-      "shares": {
-        "organic": 63.7,
-        "mixed": 13,
-        "automation": 23.4
-      }
-    },
-    {
-      "hour": 21,
-      "prs": 25433,
-      "scored": 24122,
-      "counts": {
-        "organic": 15077,
-        "mixed": 3220,
-        "automation": 5825,
-        "insufficient-data": 1311
-      },
-      "shares": {
-        "organic": 62.5,
-        "mixed": 13.3,
-        "automation": 24.1
-      }
-    },
-    {
       "hour": 22,
-      "prs": 23049,
-      "scored": 21977,
+      "prs": 23462,
+      "scored": 22376,
       "counts": {
-        "organic": 13750,
-        "mixed": 3022,
-        "automation": 5205,
-        "insufficient-data": 1072
+        "organic": 13929,
+        "mixed": 3110,
+        "automation": 5337,
+        "insufficient-data": 1086
       },
       "shares": {
-        "organic": 62.6,
-        "mixed": 13.8,
-        "automation": 23.7
+        "organic": 62.2,
+        "mixed": 13.9,
+        "automation": 23.9
       }
     },
     {
       "hour": 23,
-      "prs": 21118,
-      "scored": 20167,
+      "prs": 21504,
+      "scored": 20541,
       "counts": {
-        "organic": 11992,
-        "mixed": 2880,
-        "automation": 5295,
-        "insufficient-data": 951
+        "organic": 12138,
+        "mixed": 2959,
+        "automation": 5444,
+        "insufficient-data": 963
       },
       "shares": {
-        "organic": 59.5,
-        "mixed": 14.3,
-        "automation": 26.3
+        "organic": 59.1,
+        "mixed": 14.4,
+        "automation": 26.5
       }
     }
   ],
   "timezones": {
     "from": "2026-11-28",
-    "to": "2026-12-29",
+    "to": "2026-12-31",
     "regions": {
       "americas": {
-        "count": 36053,
-        "share": "20.4",
+        "count": 37964,
+        "share": "20.2",
         "classifications": {
           "organic": {
-            "count": 20616,
-            "percentage": "57.2"
+            "count": 21524,
+            "percentage": "56.7"
           },
           "mixed": {
-            "count": 7784,
-            "percentage": "21.6"
+            "count": 8289,
+            "percentage": "21.8"
           },
           "automation": {
-            "count": 7653,
-            "percentage": "21.2"
+            "count": 8151,
+            "percentage": "21.5"
           }
         }
       },
       "europe-africa": {
-        "count": 47900,
-        "share": "27.1",
+        "count": 50245,
+        "share": "26.7",
         "classifications": {
           "organic": {
-            "count": 29488,
-            "percentage": "61.6"
+            "count": 30662,
+            "percentage": "61.0"
           },
           "mixed": {
-            "count": 8857,
-            "percentage": "18.5"
+            "count": 9417,
+            "percentage": "18.7"
           },
           "automation": {
-            "count": 9555,
-            "percentage": "19.9"
+            "count": 10166,
+            "percentage": "20.2"
           }
         }
       },
       "asia-oceania": {
-        "count": 41729,
-        "share": "23.6",
+        "count": 44749,
+        "share": "23.8",
         "classifications": {
           "organic": {
-            "count": 20255,
-            "percentage": "48.5"
+            "count": 21609,
+            "percentage": "48.3"
           },
           "mixed": {
-            "count": 10308,
-            "percentage": "24.7"
+            "count": 11016,
+            "percentage": "24.6"
           },
           "automation": {
-            "count": 11166,
-            "percentage": "26.8"
+            "count": 12124,
+            "percentage": "27.1"
           }
         }
       },
       "unknown": {
-        "count": 50777,
-        "share": "28.8",
+        "count": 55420,
+        "share": "29.4",
         "classifications": {
           "organic": {
-            "count": 16794,
-            "percentage": "33.1"
+            "count": 18076,
+            "percentage": "32.6"
           },
           "mixed": {
-            "count": 9761,
-            "percentage": "19.2"
+            "count": 10457,
+            "percentage": "18.9"
           },
           "automation": {
-            "count": 24222,
-            "percentage": "47.7"
+            "count": 26887,
+            "percentage": "48.5"
           }
         }
       }
     },
     "localHours": {
       "organic": [
-        3362,
-        2942,
-        365,
-        200,
-        139,
-        118,
-        109,
-        99,
-        833,
-        1623,
-        2802,
-        3730,
-        4475,
-        4910,
-        5079,
-        5338,
-        5269,
-        5358,
-        4887,
-        4364,
-        3970,
-        3755,
-        3391,
-        3241
+        3553,
+        3107,
+        384,
+        213,
+        143,
+        126,
+        113,
+        112,
+        888,
+        1742,
+        2932,
+        3927,
+        4680,
+        5150,
+        5305,
+        5595,
+        5511,
+        5591,
+        5082,
+        4571,
+        4164,
+        3944,
+        3564,
+        3398
       ],
       "mixed": [
-        1921,
-        1186,
-        269,
-        160,
-        72,
-        42,
-        60,
-        49,
-        307,
-        677,
-        1058,
-        1313,
-        1538,
-        1747,
-        1842,
-        1829,
-        1898,
-        1755,
-        1666,
-        1574,
-        1542,
-        1528,
-        1443,
-        1473
+        2029,
+        1279,
+        277,
+        166,
+        76,
+        43,
+        68,
+        56,
+        331,
+        730,
+        1151,
+        1395,
+        1636,
+        1863,
+        1963,
+        1937,
+        2038,
+        1901,
+        1770,
+        1677,
+        1658,
+        1609,
+        1510,
+        1559
       ],
       "automation": [
-        2487,
-        1615,
-        414,
-        143,
-        89,
-        68,
-        69,
-        62,
-        530,
-        857,
-        1138,
-        1619,
+        2661,
+        1697,
+        436,
+        153,
+        92,
+        75,
+        73,
+        66,
+        562,
+        907,
+        1245,
+        1708,
+        1677,
         1567,
-        1458,
-        1494,
-        1574,
-        1592,
-        1527,
-        1568,
-        1598,
-        1681,
-        1638,
-        1847,
-        1739
+        1624,
+        1719,
+        1694,
+        1667,
+        1662,
+        1714,
+        1835,
+        1767,
+        1984,
+        1856
       ]
     }
   },
