@@ -42,6 +42,11 @@ const endpoints: Endpoint[] = [
 		description:
 			"Repositories included in the scan, flat and grouped by category.",
 	},
+	{
+		path: "/api/wrapped",
+		description:
+			"The 2026 wrapped: totals, records, repos, accounts and more, with notes on how to read them.",
+	},
 ];
 
 const escapeHtml = (value: string) =>
